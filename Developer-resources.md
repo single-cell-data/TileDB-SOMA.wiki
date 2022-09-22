@@ -1,0 +1,11 @@
+- Starter info:
+    - [R tutorial notebook](https://cloud.tiledb.com/notebooks/details/tiledb-genomics-dev/056c72cd-3d8d-4e1e-b5bc-92529b224386/preview), [Python tutorial notebook](https://cloud.tiledb.com/notebooks/details/tiledb-genomics-dev/b7d78def-da33-483b-8c53-dce8aa8199a0/preview)
+- Spec: [old spec](https://github.com/single-cell-data/TileDB-SOMA/blob/main-old/spec/specification.md), [new spec](https://github.com/single-cell-data/SOMA/blob/spec-revision/brainstorming.md) 
+- Docs:
+    - [Python API](https://tiledb-inc-tiledb-soma.readthedocs-hosted.com/en/latest/python-api.html), [R API](https://single-cell-data.github.io/TileDB-SOMA/)
+    - [Readthedocs project page](https://readthedocs.com/projects/tiledb-inc-tiledb-soma/), [Readthedocs build page](https://readthedocs.com/projects/tiledb-inc-tiledb-soma/builds/)
+    - Python examples on GitBook, R examples on GitBook — WIP
+- Repo:
+    - branches: [main-old](https://github.com/single-cell-data/TileDB-SOMA/tree/main-old), [main](https://github.com/single-cell-data/TileDB-SOMA/tree/main)
+    - Old PyPI (needs updating): https://pypi.org/project/tiledbsc/, https://test.pypi.org/project/tiledbsc/
+    - New PyPI (incomplete, test only): https://test.pypi.org/project/tiledbsoma/

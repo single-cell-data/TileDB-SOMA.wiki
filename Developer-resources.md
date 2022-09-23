@@ -9,3 +9,7 @@
     - branches: [main-old](https://github.com/single-cell-data/TileDB-SOMA/tree/main-old), [main](https://github.com/single-cell-data/TileDB-SOMA/tree/main)
     - Old PyPI (needs updating): https://pypi.org/project/tiledbsc/, https://test.pypi.org/project/tiledbsc/
     - New PyPI (incomplete, test only): https://test.pypi.org/project/tiledbsoma/
+- Coding and code review:
+    - 1 reviewer suffices unless stated otherwise, unless explicitly:
+        - If the author wants more than one approval, they should @-tag the people they need
+        - If the one accepting reviewer says "LGTM, but I lack enough context on ____ to be sure" they should say so (and, ideally and if possible, @-tag someone who they think would be a good second approver)

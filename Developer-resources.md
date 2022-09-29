@@ -7,6 +7,7 @@
   * Python examples on GitBook, R examples on GitBook — WIP
 * Repo:
   * branches: [main-old](https://github.com/single-cell-data/TileDB-SOMA/tree/main-old), [main](https://github.com/single-cell-data/TileDB-SOMA/tree/main)
+  * As of September 2022 the `main-old` branch is released at PyPI and is recommended for installation; the `main` branch is effectively a `dev` branch.
   * Old PyPI (needs updating): https://pypi.org/project/tiledbsc/, https://test.pypi.org/project/tiledbsc/
   * New PyPI (incomplete, test only): https://test.pypi.org/project/tiledbsoma/
 * Automated QA:

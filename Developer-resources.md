@@ -32,6 +32,21 @@
     * Breaking changes
 * In case of backport fixes we will imitate what core does wherein it uses release branches like `release-2.11`
 
+* Tagging plan:
+
+  * While `main-old` is the deliverable and `main` is in development:
+    * Release `main-old` as 0.1.14 etc
+      * Users who want to install the existing `tiledbsoma` code will be able to do `pip install tiledbsoma`
+    * Release `main` as 0.5.0a1 etc -- the key is the `a`
+      * PyPI will automagically treat this as a "pre-release" at the PyPI level
+      * Also flag the GitHub release as "pre-release" at the GitHub level even though that isn't necessary for PyPI
+      * Users who want to install this version can do `pip install --pre tiledbsoma`
+  * Once `main` is released:
+    * Continue to release `main-old` as 0.1.19 etc
+    * Release `main` as 0.5.2 etc -- no `a` -- or, maybe 1.0.0 etc
+    * Users who run `pip install tiledbsoma` will get this `main` version
+    * Users who want `main-old` can ask for it via `pip install tiledbsoma~=0.1.x`
+
 # Automated QA
 
 * These run in CI, so you can run them locally (in `apis/python`) before putting up a PR: `black`, `isort`, `flake8`, `mypy`, `python -m pytest tests`

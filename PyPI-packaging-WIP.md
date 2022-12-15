@@ -16,3 +16,5 @@ docker run -e VERSION=0.2.0 --rm -it ubuntu:20.04 bash -ec '
   pip3 install tiledbsoma==${VERSION}
   python3 -c "import tiledbsoma; print(tiledbsoma.libtiledbsoma.__file__)"'
 ```
+
+Once we're comfortable the py-packaging workflow is working reliably, then we can [automate PyPI publication](https://cibuildwheel.readthedocs.io/en/stable/deliver-to-pypi/#automatic-method) from it.

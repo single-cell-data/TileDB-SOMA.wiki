@@ -41,6 +41,7 @@
       * PyPI will automagically treat this as a "pre-release" at the PyPI level
       * Do not flag the GitHub release as "pre-release" at the GitHub level, so a PyPI wheel will get build
       * Do not flag as latest release at the GitHub release level
+      * https://pypi.org/project/tiledbsoma/#history
       * Users who want to install this version can do `pip install --pre tiledbsoma`
   * Once `main` is released:
     * Continue to release `main-old` as 0.1.19 etc

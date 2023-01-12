@@ -19,10 +19,9 @@
 * Branches: [main-old](https://github.com/single-cell-data/TileDB-SOMA/tree/main-old), [main](https://github.com/single-cell-data/TileDB-SOMA/tree/main)
   * As of September 2022 the `main-old` branch is released at PyPI and is recommended for installation
   * The `main` branch is effectively a `dev` branch
-* Old PyPI (needs updating): https://pypi.org/project/tiledbsc/, https://test.pypi.org/project/tiledbsc/
-* New PyPI (incomplete, test only): https://test.pypi.org/project/tiledbsoma/
+* PyPI: https://test.pypi.org/project/tiledbsoma/
 
-* Be sure to bump the tiledbsoma version at `apis/r/DESCRIPTION`
+* Be sure to bump the `tiledbsoma` version at `apis/r/DESCRIPTION`
 * Tag at https://github.com/single-cell-data/TileDB-SOMA/releases
   * Tag off `main-old` for old-api-impl; when we start doing releases for new-api-impl we'll tag off `main`
     * If you've created a GitHub branch (not tag, branch) like `0.1.20`, do not tag that branch -- instead, merge that PR back to `main-old` and then make the tag on `main-old` -- else PyPI-publish CI won't run

@@ -14,6 +14,12 @@
 * [Readthedocs project page](https://readthedocs.com/projects/tiledb-inc-tiledb-soma/), [Readthedocs build page](https://readthedocs.com/projects/tiledb-inc-tiledb-soma/builds/)
 * Python examples on GitBook, R examples on GitBook — WIP
 
+# PRs
+
+* OK to branch from [https://github.com/single-cell-data/TileDB-SOMA](https://github.com/single-cell-data/TileDB-SOMA) -- no need to fork-and-branch (although you can if you like)
+* Follow the PR template
+* Pro-tip: `alias pav='python -m pre_commit run -a -v'` before submitting the PR, to catch CI issues before they reach GitHub
+
 # Branches and releases
 
 * Branches: [main-old](https://github.com/single-cell-data/TileDB-SOMA/tree/main-old), [main](https://github.com/single-cell-data/TileDB-SOMA/tree/main)

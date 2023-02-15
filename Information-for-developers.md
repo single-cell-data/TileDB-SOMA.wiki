@@ -57,6 +57,14 @@
     * Users who run `pip install tiledbsoma` will get this `main` version
     * Users who want `main-old` can ask for it via `pip install tiledbsoma~=0.1.x`
 
+# Top-level namespacing
+
+* Items in the top-level namespace should include things we expect a user to instantiate themselves or call directly
+* Exception: helper packages such as `tiledbsoma.io`
+* Anything storage-dependent should include the storage engine as a prefix or submodule: e.g. `soma.tiledb_foo()`
+  * For Python: prefix or submodule
+  * For R: use a prefix since there are no submodules in R
+
 # Automated QA
 
 * These run in CI, so you can run them locally (in `apis/python`) before putting up a PR: `black`, `isort`, `flake8`, `mypy`, `python -m pytest tests`

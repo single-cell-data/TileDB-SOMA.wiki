@@ -6,7 +6,7 @@
 # Spec
 
 * [Original spec](https://github.com/single-cell-data/TileDB-SOMA/blob/main-old/spec/specification.md)
-* [Updated spec](https://github.com/single-cell-data/SOMA/blob/spec-revision/brainstorming.md) 
+* [Updated spec](https://github.com/single-cell-data/SOMA/blob/main/abstract_specification.md) 
 
 # Docs
 

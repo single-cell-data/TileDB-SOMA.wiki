@@ -1,4 +1,4 @@
-This is temporary documentation for publishing PyPI packages after [#605](https://github.com/single-cell-data/TileDB-SOMA/wiki#branches-and-releases); to be merged into [Home](https://github.com/single-cell-data/TileDB-SOMA/wiki) once finalized.
+This is temporary documentation for publishing PyPI packages after [#605](https://github.com/single-cell-data/TileDB-SOMA/pull/605); to be merged into [Home](https://github.com/single-cell-data/TileDB-SOMA/wiki) once finalized.
 
 1. Tag the desired commit, e.g. `git tag 0.5.0a2 && git push origin --tags` (notice there is no `v` preceding the version number).
 2. If the [python-packaging workflow](https://github.com/single-cell-data/TileDB-SOMA/actions/workflows/python-packaging.yml) doesn't trigger automatically, click "Run workflow" on that page and select the new tag.

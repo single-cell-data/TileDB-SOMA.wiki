@@ -8,11 +8,13 @@
 * [Original spec](https://github.com/single-cell-data/TileDB-SOMA/blob/main-old/spec/specification.md)
 * [Updated spec](https://github.com/single-cell-data/SOMA/blob/main/abstract_specification.md) 
 
+<!--
 # Docs
 
 * [Python API](https://tiledb-inc-tiledb-soma.readthedocs-hosted.com/en/latest/python-api.html), [R API](https://single-cell-data.github.io/TileDB-SOMA/)
 * [Readthedocs project page](https://readthedocs.com/projects/tiledb-inc-tiledb-soma/), [Readthedocs build page](https://readthedocs.com/projects/tiledb-inc-tiledb-soma/builds/)
 * Python examples on GitBook, R examples on GitBook — WIP
+-->
 
 # PRs
 

@@ -67,6 +67,12 @@
   * For Python: prefix or submodule
   * For R: use a prefix since there are no submodules in R
 
+# Sandbox setup
+
+* Python: https://github.com/single-cell-data/TileDB-SOMA/blob/main/apis/python/README.md
+* R: https://github.com/single-cell-data/TileDB-SOMA/blob/main/apis/r/README.md
+* C++: https://github.com/single-cell-data/TileDB-SOMA/blob/main/libtiledbsoma/README.md
+
 # Automated QA
 
 * These run in CI, so you can run them locally (in `apis/python`) before putting up a PR: `black`, `isort`, `flake8`, `mypy`, `python -m pytest tests`

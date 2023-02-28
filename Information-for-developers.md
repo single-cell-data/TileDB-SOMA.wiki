@@ -27,7 +27,7 @@
 * Branches: [main-old](https://github.com/single-cell-data/TileDB-SOMA/tree/main-old), [main](https://github.com/single-cell-data/TileDB-SOMA/tree/main)
   * As of September 2022 the `main-old` branch is released at PyPI and is recommended for installation
   * The `main` branch is effectively a `dev` branch
-* PyPI: https://test.pypi.org/project/tiledbsoma/
+* PyPI: https://pypi.org/project/tiledbsoma/#history
 
 * Be sure to bump the `tiledbsoma` version at `apis/r/DESCRIPTION`
 * Tag at https://github.com/single-cell-data/TileDB-SOMA/releases

@@ -6,7 +6,7 @@ This is temporary documentation for publishing PyPI packages after [#605](https:
 4. Open the workflow run page ([example](https://github.com/single-cell-data/TileDB-SOMA/actions/runs/3700742818)) and download the three ZIP files (`sdist.zip`, `wheels-macosx.zip`, `wheels-manylinux2014.zip`).
 6. Create and cd into a temp directory, and extract the three ZIP files there.
   * You should have a flat directory with one `.tar.gz` and numerous `.whl` files (the sdist and wheels, respectively), with the expected version number in the filenames.
-7. `twine check tiledbsoma-*` and check all PASSED. ([twine docs](https://twine.readthedocs.io/en/stable/))
+7. `twine check tiledbsoma-*` and check all PASSED. (See als0 [twine docs](https://twine.readthedocs.io/en/stable/).)
 8. `twine upload tiledbsoma-*` and provide your PyPI creds or [API token](https://pypi.org/help/#apitoken)
 9. Look over [PyPI releases](https://pypi.org/project/tiledbsoma/0.5.0a2/#history) and sanity test (with the new version number):
 

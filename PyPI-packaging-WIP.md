@@ -1,6 +1,6 @@
 This is temporary documentation for publishing PyPI packages after [#605](https://github.com/single-cell-data/TileDB-SOMA/pull/605); to be merged into [the main wiki](https://github.com/single-cell-data/TileDB-SOMA/wiki) once finalized.
 
-1. Tag the desired commit, e.g. `git tag 0.5.0a2 && git push origin --tags` (notice there is no `v` preceding the version number).
+1. Tag the desired commit, e.g. `git tag 0.5.0a2 && git push origin --tags` (notice there is no `v` preceding the version number) -- or use [_Draft a new release_](https://github.com/single-cell-data/TileDB-SOMA/releases) in the GitHub UI.
 2. If the [python-packaging workflow](https://github.com/single-cell-data/TileDB-SOMA/actions/workflows/python-packaging.yml) doesn't trigger automatically, click "Run workflow" on that page and select the new tag.
 3. Wait 30-45 minutes for the python-packaging workflow to complete.
 4. Open the workflow run page ([eg](https://github.com/single-cell-data/TileDB-SOMA/actions/runs/3700742818)) and download the three ZIP files (sdist, wheels-macosx, wheels-manylinux2014).

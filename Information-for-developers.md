@@ -51,19 +51,3 @@ See https://github.com/single-cell-data/TileDB-SOMA/wiki/Branches-and-releases.
   * If the author wants more than one approval, they should @-tag the people they need
   * If the one accepting reviewer says "LGTM, but I lack enough context on ____ to be sure" they should say so (and, ideally and if possible, @-tag someone who they think would be a good second approver)
 * Squash-and-merge is preferred
-
-# Doc work and sandbox previews
-
-* As tracked on [issue 1041](https://github.com/single-cell-data/TileDB-SOMA/issues/1041), we will be transitioning content rendering to Quarto. Meanwhile, though, we can check rendering using `sphinx` (for Python) and `pkgdown` (for R).
-* `sphinx` instructions:
-  * `cd` to the repo base (not `apis/python`)
-  * It won't pick up editable installs. Therefore after each sandbox edit you must do `pip uninstall -y tiledbsoma && pip install apis/python`
-  * Run `doc/sandbox-gen.sh`
-  * Open `doc/html/index.html`
-  * Iterate
-* `pkgdown` instructions:
-  * `cd` to `apis/r` (not the repo base)
-  * `R CMD INSTALL --no-byte-compile --no-test-load --no-docs --no-html .`
-  * Within R: `pkgdown::build_site()`
-  * Open `docs/index.html`
-  * Iterate

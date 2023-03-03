@@ -4,6 +4,7 @@
   * It won't pick up editable installs. Therefore after each sandbox edit you must do `pip uninstall -y tiledbsoma && pip install apis/python`
   * Run `doc/sandbox-gen.sh`
   * Open `doc/html/index.html`
+  * (Or, use `docs/local-build.sh`)
   * Iterate
 * `pkgdown` instructions:
   * `cd` to `apis/r` (not the repo base)

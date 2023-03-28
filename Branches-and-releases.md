@@ -1,4 +1,4 @@
-Note: these notes need to be updated to accommodate validation in Conda. Stay tuned!
+> **Note: these notes need to be updated to accommodate validation in Conda. Stay tuned!**
 
 * Branches: [main-old](https://github.com/single-cell-data/TileDB-SOMA/tree/main-old), [main](https://github.com/single-cell-data/TileDB-SOMA/tree/main)
   * As of September 2022 the `main-old` branch is released at PyPI and is recommended for installation

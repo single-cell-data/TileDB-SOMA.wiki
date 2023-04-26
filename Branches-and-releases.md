@@ -27,8 +27,7 @@
       * Do not flag the GitHub release as "pre-release" at the GitHub level, so a PyPI wheel will get build
       * Do not flag as latest release at the GitHub release level
       * https://pypi.org/project/tiledbsoma/#history
-      * IMPORTANT: there are (as of 0.5.0a2) manual steps _you must perform_ to complete the release: see [this how-to guide](https://github.com/single-cell-data/TileDB-SOMA/wiki/PyPI-packaging-WIP)
-      * Users who want to install this version can do `pip install --pre tiledbsoma`
+      * Users who want to install this version can do `pip install tiledbsoma`
   * Once `main` is released:
     * Continue to release `main-old` as 0.1.19 etc
     * Release `main` as 0.5.2 etc -- no `a` -- or, maybe 1.0.0 etc

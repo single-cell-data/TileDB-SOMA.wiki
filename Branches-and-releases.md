@@ -40,7 +40,7 @@
     - Pro-tip: this `tiledbsoma-feedstock` CI takes about half an hour to run
     - If you need to iterate, do additional commits on the branch
 - Publish a git tag and GitHub release, trigger CI to build, and publish PyPI packages.
-    - https://github.com/single-cell-data/TileDB-SOMA/wiki/Branches-and-releases
+    - See https://github.com/single-cell-data/TileDB-SOMA/wiki/PyPI-packaging-notes for how to manually upload to PyPI if needed
 - Conda and R (i.e. CRAN) will require manual updating/triggering of updating pipeline.
     - Another feedstock PR but with the final SHA. And this one to actually merge, not just put up as a CI canary like the previous one was
     - Same `recipe/meta.yaml`

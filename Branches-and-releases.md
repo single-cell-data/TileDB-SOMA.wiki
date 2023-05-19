@@ -41,7 +41,17 @@
     - If you need to iterate, do additional commits on the branch
 - Publish a git tag and GitHub release, trigger CI to build, and publish PyPI packages.
     - See https://github.com/single-cell-data/TileDB-SOMA/wiki/PyPI-packaging-notes for how to manually upload to PyPI if needed
-- Conda and R (i.e. CRAN) will require manual updating/triggering of updating pipeline.
+    - Aside for arm64 (M1/M2) Macs:
+        - As noted on https://github.com/single-cell-data/TileDB-SOMA/pull/1385, using GitHub Actions as of mid-2023 the best we can do for MacOS arm64 is to _cross-compile_ for arm64 while actually running on x86_64.
+        - This is tracked here: https://github.com/github/roadmap/issues/528 -- TL;DR maybe 2023Q4 GHA will have this available
+        - This also means we can _build_ the arm64 wheels in CI but we cannot _smoke-test them_ -- since we do not have arm64 hardware to run the smoke test on
+            - Consolation prize:
+            - Get the artifacts from the CI job
+            - Download and unzip `wheels-macos-arm64.zip`
+            - `pip install tiledbsoma-i.j.k-cp311-cp311-macosx_11_0_arm64.whl` (or whatever your OS version)
+            - In Python, `import tiledbsoma` and `tiledbsoma.show_package_versions()`
+            - Run unit tests via `python -m pytest apis/python/tests`
+    - Conda and R (i.e. CRAN) will require manual updating/triggering of updating pipeline.
     - Another feedstock PR but with the final SHA. And this one to actually merge, not just put up as a CI canary like the previous one was
     - Same `recipe/meta.yaml`
     - Pro-tip, this `tiledbsoma-feedstock` CI takes about half an hour to run

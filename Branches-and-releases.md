@@ -57,6 +57,19 @@
     - Pro-tip, this `tiledbsoma-feedstock` CI takes about half an hour to run
     - But update `sha` and `url` this time, with `git_url` and `git_rev` commented back out
     - The `sha256` is computed from `TileDB-SOMA-i.j.k.tar.gz` which can be found at `https://github.com/single-cell-data/TileDB-SOMA/releases/tag/i.j.k`
+    - Re-render locally. This will do a `git commit` on your behalf in your local repo: `git push` this.
+```
+mamba install conda-smithy
+cd tiledbsoma-feedstock
+conda smithy rerender --commit auto
+
+# or keeping your base env clean
+mamba create --yes -n rerender conda-smithy
+conda activate conda-smithy
+cd tiledbsoma-feedstock
+conda smithy rerender --commit auto
+```
+
 - Anaconda links:
     - https://anaconda.org/tiledb/libtiledbsoma
     - https://anaconda.org/tiledb/tiledbsoma-py

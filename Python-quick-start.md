@@ -10,6 +10,10 @@ python -m pip install tiledbsoma
 mamba install -c conda-forge -c tiledb tiledbsoma-py
 ```
 
+## API documentation
+
+[https://tiledbsoma.readthedocs.io/en/latest/python-api.html](https://tiledbsoma.readthedocs.io/en/latest/python-api.html)
+
 ## Usage examples
 
 ### Building a SOMA object

@@ -11,6 +11,10 @@ install.packages('tiledbsoma',
 mamba install -c conda-forge -c tiledb r-tiledbsoma
 ```
 
+## R package documentation
+
+[https://single-cell-data.github.io/TileDB-SOMA/](https://single-cell-data.github.io/TileDB-SOMA/)
+
 ## Usage examples
 
 *Coming Soon*

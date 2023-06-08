@@ -1,9 +1,13 @@
 ## Installation
 
-TileDB-SOMA is available on [PyPI](https://pypi.org/project/tiledbsoma/) and can be installed via `pip` as indicated below. Full installation instructions can be found [here](https://github.com/single-cell-data/TileDB-SOMA/blob/main/apis/python/README.md).
+TileDB-SOMA is available on [PyPI](https://pypi.org/project/tiledbsoma/) and [Conda](https://anaconda.org/tiledb/tiledbsoma-py), and can be installed via `pip` or `mamba` as indicated below. Full installation instructions can be found [here](https://github.com/single-cell-data/TileDB-SOMA/blob/main/apis/python/README.md).
 
 ```bash
-pip install tiledbsoma
+python -m pip install tiledbsoma
+```
+
+```bash
+mamba install -c conda-forge -c tiledb tiledbsoma-py
 ```
 
 ## Usage examples

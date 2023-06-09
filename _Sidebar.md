@@ -2,9 +2,9 @@
 
 * [R quick start](R-quick-start)
 * [Python quick start](Python-quick-start)
-* [R package documentation](https://single-cell-data.github.io/TileDB-SOMA/)
-* [Python package documentation](https://tiledbsoma.readthedocs.io/en/latest/python-api.html)
-* [The SOMA specification](https://github.com/single-cell-data/SOMA/blob/main/abstract_specification.md)
+* [R package documentation ⧉](https://single-cell-data.github.io/TileDB-SOMA/)
+* [Python package documentation ⧉](https://tiledbsoma.readthedocs.io/en/latest/python-api.html)
+* [The SOMA specification ⧉](https://github.com/single-cell-data/SOMA/blob/main/abstract_specification.md)
 
 ## Developing TileDB-SOMA
 

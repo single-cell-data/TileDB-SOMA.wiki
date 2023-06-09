@@ -2,6 +2,7 @@
 
 * [R quick start](R-quick-start)
 * [Python quick start](Python-quick-start)
+* [The SOMA specification](https://github.com/single-cell-data/SOMA/blob/main/abstract_specification.md)
 
 ## Developing TileDB-SOMA
 

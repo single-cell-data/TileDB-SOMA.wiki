@@ -83,6 +83,7 @@ conda smithy rerender --commit auto
     - Where you can see more: https://dev.azure.com/TileDB-Inc/CI/_build?definitionId=43
     - Go to https://dev.azure.com/TileDB-Inc/CI/_build and look for `Merge pull request ...`
 - Update TileDB-internal docker-image repos
+    - See the internal Notion document for mechanics
 - Notify the TileDB Cloud team in their internal Slack channel that new versions are forthcoming and indicate whether or not the deployment needs to be prioritized for a customer/prospect. 
 - Post release notifications in:
     - The cross-company Slack channel

@@ -66,6 +66,8 @@
     - The `sha256` is computed from `TileDB-SOMA-i.j.k.tar.gz` which can be found at `https://github.com/single-cell-data/TileDB-SOMA/releases/tag/i.j.k`
     - Re-render locally. This will do a `git commit` on your behalf in your local repo: `git push` this.
 ```
+conda install -n root -c conda-forge conda-smithy
+# or perhaps
 mamba install conda-smithy
 cd tiledbsoma-feedstock
 conda smithy rerender --commit auto

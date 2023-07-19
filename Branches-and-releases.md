@@ -92,3 +92,13 @@ conda smithy rerender --commit auto
     - The cross-company Slack channel
     - The `#release` channel
     - Customer channels
+
+## Artifacts
+
+* GitHub https://github.com/single-cell-data/TileDB-SOMA/releases
+* PyPI https://pypi.org/project/tiledbsoma
+* r-universe https://tiledb-inc.r-universe.dev/tiledbsoma
+* Conda
+  * https://anaconda.org/tiledb/libtiledbsoma/labels
+  * https://anaconda.org/tiledb/tiledbsoma-py/labels
+  * https://anaconda.org/tiledb/r-tiledbsoma/labels

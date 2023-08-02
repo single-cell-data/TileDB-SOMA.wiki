@@ -13,7 +13,7 @@
     - We use [semantic versioning](https://semver.org) which is seemingly unambiguous: majors for backward-incompatible changes, minors for new features that are backward-compatible, micros for bugfixes
     - But in reality this is subjective: for example, if something was a bit incomplete before, was its incompleteness a bug being fixed, or is the new bit a new feature?
     - Be sure to also bump the tiledbsoma version at `apis/r/DESCRIPTION`, as this lives outside of GitHub versioning
-- Considering the scope of changes in the release, a release candidate (e.g. `i.j.krc0`) might be required if:
+- Considering the scope of changes in the release, a release candidate (e.g. `i.j.k-rc0`) might be required if:
     - If new dependencies, end-to-end validation is required
     - If new features are introduced, validation of features is required
     - If there are removals of APIs, validation of downstream software is required

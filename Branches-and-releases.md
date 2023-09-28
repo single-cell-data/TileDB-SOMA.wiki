@@ -73,6 +73,16 @@ cd tiledbsoma-feedstock
 conda smithy rerender --commit auto
 ```
 
+If
+```
+RuntimeError: conda-smithy version (3.24.1) is out-of-date (3.26.3) in conda-smithy's environment. Exiting.
+```
+then
+```
+mamba upgrade -c conda-forge conda-smithy -n base
+```
+and retry the above.
+
 - Anaconda links:
     - https://anaconda.org/tiledb/libtiledbsoma
     - https://anaconda.org/tiledb/tiledbsoma-py

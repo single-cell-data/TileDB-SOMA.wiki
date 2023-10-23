@@ -18,7 +18,7 @@ mamba install -c conda-forge -c tiledb r-tiledbsoma
 
 *Note, we're using `mamba` here as a drop-in replacement for `conda` to accelerate the install process.*
 
-### 1.4.4 note
+### 1.4.* note
 
 As of October 2023 TileDB-SOMA-R 1.4.4 is released with a dependency on TileDB-R 0.20.3. Meanwhile TileDB-SOMA-R 1.5.0 is in prep and TileDB-R 0.21.1 exists. In order to obtain 0.20.3, you may use the following example which has been tested in a vanilla Docker image.
 

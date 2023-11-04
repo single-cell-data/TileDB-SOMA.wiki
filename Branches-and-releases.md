@@ -102,11 +102,20 @@ and retry the above.
 * GitHub https://github.com/single-cell-data/TileDB-SOMA/releases
 * PyPI https://pypi.org/project/tiledbsoma
 * r-universe https://tiledb-inc.r-universe.dev/tiledbsoma
-* Conda
+* Conda feedstocks
+  * Core https://github.com/conda-forge/tiledb-feedstock
+  * TileDB-Py https://github.com/conda-forge/tiledb-py-feedstock
+  * TileDB-R https://github.com/conda-forge/r-tiledb-feedstock
+  * TileDB-SOMA https://github.com/TileDB-Inc/tiledbsoma-feedstock
+* Conda artifacts
+  * https://anaconda.org/conda-forge/tiledb/labels
+  * https://anaconda.org/conda-forge/tiledb-py/labels
+  * https://anaconda.org/conda-forge/r-tiledb/labels
   * https://anaconda.org/tiledb/libtiledbsoma/labels
   * https://anaconda.org/tiledb/tiledbsoma-py/labels
   * https://anaconda.org/tiledb/r-tiledbsoma/labels
 
+Note that all Conda artifacts for dependent packages must be present in order to Conda-ify TileDB-SOMA.
 
 ## Aside for arm64 (M1/M2) Macs
 

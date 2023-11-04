@@ -36,6 +36,15 @@
 - Before publishing a particular Git tag somewhere on the branch, put up a PR on the this repo bumping the package version in `apis/r/DESCRTIPTION` and `apis/r/NEWS.md`, as the R package gets its version _not_ from the GitHub tag
 - Before publishing a particular Git tag somewhere on the branch, put up a PR on the feedstock repo with the SHA of the commit you would be tagging
     - Do this no matter how trivial the tag is, even if it's a small patch/micro release touching only one file
+    - Check all dependencies are ready:
+        - Conda feedstocks
+            - Core https://github.com/conda-forge/tiledb-feedstock
+            - TileDB-Py https://github.com/conda-forge/tiledb-py-feedstock
+            - TileDB-R https://github.com/conda-forge/r-tiledb-feedstock
+    - Conda artifacts
+        - https://anaconda.org/conda-forge/tiledb/labels
+        - https://anaconda.org/conda-forge/tiledb-py/labels
+        - https://anaconda.org/conda-forge/r-tiledb/labels
     - Edit `recipe/meta.yaml` to point at a `git_url` and `git_rev` than `sha` and `url`
     - When it comes time to update `recipe/meta.yaml` for a new release, explicitly compare the value of the `Version` field in `apis/r/DESCRIPTION` with the jinja2 variable `version_r` in the recipe
     - Example PR: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/18

@@ -46,6 +46,7 @@
         - https://anaconda.org/conda-forge/tiledb-py/labels
         - https://anaconda.org/conda-forge/r-tiledb/labels
     - Edit `recipe/meta.yaml` to point at a `git_url` and `git_rev` than `sha` and `url`
+    - Beware `rc` vs `main` release channel as here: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/46/files
     - When it comes time to update `recipe/meta.yaml` for a new release, explicitly compare the value of the `Version` field in `apis/r/DESCRIPTION` with the jinja2 variable `version_r` in the recipe
     - Example PR: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/18
     - Wait for CI on this repo to be green
@@ -64,6 +65,7 @@
 - Conda and R (i.e. CRAN) will require manual updating/triggering of updating pipeline.
     - Another feedstock PR but with the final SHA. And this one to actually merge, not just put up as a CI canary like the previous one was
     - Same `recipe/meta.yaml`
+    - Beware `rc` vs `main` release channel as here: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/46/files
     - Pro-tip, this `tiledbsoma-feedstock` CI takes about half an hour to run
     - But update `sha` and `url` this time, with `git_url` and `git_rev` commented back out
     - The `sha256` is computed from `TileDB-SOMA-i.j.k.tar.gz` which can be found at `https://github.com/single-cell-data/TileDB-SOMA/releases/tag/i.j.k`

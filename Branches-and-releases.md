@@ -143,3 +143,15 @@ Note that all Conda artifacts for dependent packages must be present in order to
     - `pip install tiledbsoma-i.j.k-cp311-cp311-macosx_11_0_arm64.whl` (or whatever your OS version)
     - In Python, `import tiledbsoma` and `tiledbsoma.show_package_versions()`
     - Run unit tests via `python -m pytest apis/python/tests`
+
+## Bug-fix branches
+
+Problem to solve:
+
+* TileDB-SOMA 2.n exists, depending on core 2.m et al.
+* We need to bug-fix TileDB-SOMA 2.(n-1), which depends on core 2.(m-1) et al.
+* The R DESCRIPTION-file syntax does not support upper bounds, so _any_ codemod pushed to a non-latest branch will result in the PR on TileDB-SOMA 2.(n-1) getting a version of TileDB-R for core 2.m, _unless we explicitly force it not to_.
+* Discussion: https://github.com/single-cell-data/TileDB-SOMA/pull/1993#issuecomment-1881150316
+* Solution examples:
+  * #1972 pins TileDB-R to 0.21 for the `release-1.5` branch
+  * #1996 pins TileDB-R to 0.22 for the `release-1.6` branch

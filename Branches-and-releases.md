@@ -1,3 +1,23 @@
+# Things everyone should know
+
+* Everyone should commit to `main` as a general rule
+* Micros are tagged on branches such as `release-1.5`, `release-1.6`, `release-1.7`
+  * The first will be 1.5.0, 1.6.0, 1.7.0, etc
+  * If there are subsequent PRs on a branch we can make a 1.5.1, 1.6.1, etc.
+* When you merge a PR to main, simply add a tag `backport release-1.5`, `backport release-1.6`, etc. This will put up a PR for that branch.
+* Timing:
+  * Recall _major.minor.micro_: the _minor_ is the second number and the _micro_ is the third.
+  * I know of no scenario which would cause core's major to bump, nor TileDB-SOMA's.
+  * Whenever core bumps a minor, dependent packages including TileDB-SOMA bump a minor.
+    * Example: core 2.19 appears, TileDB-Py 0.25 is tagged depending on 2.19, TileDB-R 0.23 is tagged depending on 2.19, then a TileDB-SOMA PR 
+can be put up (on `main`) depending on 2.19, 0.25, and 0.23
+    * When core 2.20 appears (along with TileDB-Py 0.26 and TileDB-R 0.24) we will tag a TileDB-SOMA 1.8 -- regardless of how much or how little development work has happened in the TileDB-SOMA repo since 1.7.
+  * If it so happens that there is a significant new feature in TileDB-SOMA, we reserve the right to bump the TileDB-SOMA minor even if there hasn't been a core release yet. As of January 2024, this hasn't happened yet, but it could.
+  * When core bumps a micro -- e.g. 2.19.0 to 2.19.1 -- we may or may not bump our micro.
+    * If the core change doesn't affect TileDB-SOMA at all, we might have no need to bump our micro.
+
+# Things the release engineer should know
+
 ## Roles
 
 - TileDB-SOMA is an open-source collaboration between TileDB and CZI
@@ -33,6 +53,7 @@
 - For each minor (`i.j++.0`) make a branch `release-i.j` but don’t make a tag yet
     - If we need to backport bugfixes from `main` later, we’ll be glad we had this
     - Also we’ll need this just below
+    - Then moment you make a new release branch like `release-1.8`, also make a new label like `backport release-1.8` -- this will allow the backport bot (discussed above) to work
 - Before publishing a particular Git tag somewhere on the branch, put up a PR on the this repo bumping the package version in `apis/r/DESCRTIPTION` and `apis/r/NEWS.md`, as the R package gets its version _not_ from the GitHub tag
 - Before publishing a particular Git tag somewhere on the branch, put up a PR on the feedstock repo with the SHA of the commit you would be tagging
     - Do this no matter how trivial the tag is, even if it's a small patch/micro release touching only one file

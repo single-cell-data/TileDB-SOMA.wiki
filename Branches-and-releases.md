@@ -83,7 +83,7 @@ can be put up (on `main`) depending on 2.19, 0.25, and 0.23
         - Bug fixes
         - Upcoming deprecation notices
     - See https://github.com/single-cell-data/TileDB-SOMA/wiki/PyPI-packaging-notes for how to manually upload to PyPI if needed
-- After a new `release-i.j` has been created, put up a PR on `main` setting `apis/r/DESCRIPTION` version to `i.j.99`: for example https://github.com/single-cell-data/TileDB-SOMA/pull/2005
+- After a new `release-i.j` has been created, put up a PR on `main` setting `apis/r/DESCRIPTION` version to `i.j.99`: for example https://github.com/single-cell-data/TileDB-SOMA/pull/2005. Subsequent commits on `main` will be `i.j.99.1`, `i.j.99.2`, etc.
 - Put up a PR on [`cellxgene_census`](https://github.com/chanzuckerberg/cellxgene-census/blob/main/api/python/cellxgene_census/pyproject.toml) to have it depend on the new TileDB-SOMA version
     - Without this, any Python user/system that installs both `tiledbsoma` and `cellxgene_census` will get the _older_ version not the _newer_
 - Conda and R (i.e. CRAN) will require manual updating/triggering of updating pipeline.

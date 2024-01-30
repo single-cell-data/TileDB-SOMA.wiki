@@ -53,7 +53,7 @@ can be put up (on `main`) depending on 2.19, 0.25, and 0.23
 - For each minor (`i.j++.0`) make a branch `release-i.j` but don’t make a tag yet
     - If we need to backport bugfixes from `main` later, we’ll be glad we had this
     - Also we’ll need this just below
-    - Then moment you make a new release branch like `release-1.8`, also make a new label like `backport release-1.8` -- this will allow the backport bot (discussed above) to work
+    - The moment you make a new release branch like `release-1.8`, also make a new label like `backport release-1.8` -- this will allow the backport bot (discussed above) to work
 - Before publishing a particular Git tag somewhere on the branch, put up a PR on the this repo bumping the package version in `apis/r/DESCRTIPTION` and `apis/r/NEWS.md`, as the R package gets its version _not_ from the GitHub tag
 - Before publishing a particular Git tag somewhere on the branch, put up a PR on the feedstock repo with the SHA of the commit you would be tagging
     - Do this no matter how trivial the tag is, even if it's a small patch/micro release touching only one file

@@ -139,7 +139,7 @@ and retry the above.
 
 * GitHub https://github.com/single-cell-data/TileDB-SOMA/releases
 * PyPI https://pypi.org/project/tiledbsoma
-* r-universe https://tiledb-inc.r-universe.dev/tiledbsoma
+* r-universe https://tiledb-inc.r-universe.dev/tiledbsoma https://chanzuckerberg.r-universe.dev/tiledbsoma
 * Conda feedstocks
   * Core https://github.com/conda-forge/tiledb-feedstock
   * TileDB-Py https://github.com/conda-forge/tiledb-py-feedstock

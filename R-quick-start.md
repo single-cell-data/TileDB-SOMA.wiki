@@ -24,9 +24,9 @@ As of October 2023 TileDB-SOMA-R 1.4.4 is released with a dependency on TileDB-R
 
 More generally:
 
-* TileDB-SOMA 1.7 requires TileDB-R 0.21.2
+* TileDB-SOMA 1.7 requires TileDB-R 0.23.0
 * TileDB-SOMA 1.6 requires TileDB-R 0.22.0
-* TileDB-SOMA 1.5 requires TileDB-R 0.23.0
+* TileDB-SOMA 1.5 requires TileDB-R 0.21.3
 
 ```
 docker run --rm -ti eddelbuettel/r2u:jammy

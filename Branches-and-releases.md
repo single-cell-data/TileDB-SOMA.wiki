@@ -54,6 +54,7 @@ can be put up (on `main`) depending on 2.19, 0.25, and 0.23
     - If we need to backport bugfixes from `main` later, we’ll be glad we had this
     - Also we’ll need this just below
     - The moment you make a new release branch like `release-1.8`, also make a new label like `backport release-1.8` -- this will allow the backport bot (discussed above) to work
+- [ ] **R DEV VERSION**: After a new `release-i.j` branch has been created, put up a PR on `main` setting `apis/r/DESCRIPTION` version to `i.j.99`: for example https://github.com/single-cell-data/TileDB-SOMA/pull/2005. Subsequent commits on `main` will be `i.j.99.1`, `i.j.99.2`, etc.
 - [ ] **R VERSION**: Before publishing a particular Git tag somewhere on the branch, put up a PR on the this repo bumping the package version in `apis/r/DESCRTIPTION` and `apis/r/NEWS.md`, as the R package gets its version _not_ from the GitHub tag
 - [ ] **FEEDSTOCK PRE-CHECK PR**: Before publishing a particular Git tag somewhere on the branch, put up a PR on the feedstock repo with the SHA of the commit you would be tagging
     - Do this no matter how trivial the tag is, even if it's a small patch/micro release touching only one file
@@ -84,7 +85,6 @@ can be put up (on `main`) depending on 2.19, 0.25, and 0.23
         - Bug fixes
         - Upcoming deprecation notices
     - See https://github.com/single-cell-data/TileDB-SOMA/wiki/PyPI-packaging-notes for how to manually upload to PyPI if needed
-- [ ] **R DEV VERSION**: After a new `release-i.j` has been created, put up a PR on `main` setting `apis/r/DESCRIPTION` version to `i.j.99`: for example https://github.com/single-cell-data/TileDB-SOMA/pull/2005. Subsequent commits on `main` will be `i.j.99.1`, `i.j.99.2`, etc.
 - [ ] **CELLXGENE-CENSUS UPDATE**: Put up a PR on [`cellxgene_census`](https://github.com/chanzuckerberg/cellxgene-census/blob/main/api/python/cellxgene_census/pyproject.toml) to have it depend on the new TileDB-SOMA version
     - Without this, any Python user/system that installs both `tiledbsoma` and `cellxgene_census` will get the _older_ version not the _newer_
 - [ ] **FEEDSTOCK POST-TAG PR**: Conda and R (i.e. CRAN) will require manual updating/triggering of updating pipeline.

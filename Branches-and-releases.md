@@ -55,7 +55,7 @@ can be put up (on `main`) depending on 2.19, 0.25, and 0.23
     - Also we’ll need this just below
     - The moment you make a new release branch like `release-1.8`, also make a new label like `backport release-1.8` -- this will allow the backport bot (discussed above) to work
 - [ ] **R DEV VERSION**: After a new `release-i.j` branch has been created, put up a PR on `main` setting `apis/r/DESCRIPTION` version to `i.j.99`: for example https://github.com/single-cell-data/TileDB-SOMA/pull/2005. Subsequent commits on `main` will be `i.j.99.1`, `i.j.99.2`, etc.
-- [ ] **R VERSION**: Before publishing a particular Git tag somewhere on the branch, put up a PR on the this repo bumping the package version in `apis/r/DESCRTIPTION` and `apis/r/NEWS.md`, as the R package gets its version _not_ from the GitHub tag
+- [ ] **R VERSION**: Immediately before publishing a particular Git tag somewhere on the branch, put up a PR on the this repo bumping the package version in `apis/r/DESCRTIPTION` and `apis/r/NEWS.md`, as the R package gets its version _not_ from the GitHub tag
 - [ ] **FEEDSTOCK PRE-CHECK PR**: Before publishing a particular Git tag somewhere on the branch, put up a PR on the feedstock repo with the SHA of the commit you would be tagging
     - Do this no matter how trivial the tag is, even if it's a small patch/micro release touching only one file
     - Check all dependencies are ready:

@@ -25,7 +25,7 @@ However, a [`SOMAExperiment`](https://github.com/single-cell-data/SOMA/blob/main
 ```python
 import tiledbsoma.io
 
-# Create a and write a SOMA Experiment, source data https://github.com/chanzuckerberg/cellxgene/raw/main/example-dataset/pbmc3k.h5ad
+# Create and write a SOMA Experiment, source data https://github.com/chanzuckerberg/cellxgene/raw/main/example-dataset/pbmc3k.h5ad
 pbmc3k_uri = tiledbsoma.io.from_h5ad("./pbmc3k", input_path = "pbmc3k.h5ad", measurement_name = "RNA")
 ``` 
 

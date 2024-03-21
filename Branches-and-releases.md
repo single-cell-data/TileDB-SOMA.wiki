@@ -57,11 +57,11 @@ What to wait for:
   * TileDB-Py release GitHub-tagged at https://github.com/TileDB-Inc/TileDB-Py/releases
   * PyPI artifacts available at https://pypi.org/project/tiledb/#history
 * TileDB-R:
-  * TileDB-Py release GitHub-tagged at https://github.com/TileDB-Inc/TileDB-R/releases
-  * https://cran.r-project.org/web/packages/tiledb/index.html
-  * https://cloud.r-project.org/web/packages/tiledb/index.html
-  * https://r2u.stat.illinois.edu/ubuntu/pool/dists/jammy/main/
+  * https://github.com/TileDB-Inc/TileDB-R/releases
   * https://tiledb-inc.r-universe.dev/tiledb
+  * https://cran.r-project.org/web/packages/tiledb/index.html
+  * https://cloud.r-project.org/web/packages/tiledb/index.html (CDN)
+  * https://r2u.stat.illinois.edu/ubuntu/pool/dists/jammy/main/ (depends on http://p3m.dev/ update)
 
 If we don't wait for all of those to be true -- if there's some urgency in getting the release out before all R binaries are available -- we need to do things like this:
 

@@ -31,7 +31,10 @@ Example scenario:
 * Currently TileDB-SOMA depends on core 2.20, TileDB-Py 0.26, and TileDB-R 0.24.
 * The latest release branch is `release-1.8`.
 * Now a 2.21 has been released.
-* We need to have `main` depend on 2.21, 0.27, and 0.25; create a `release-1.9` branch; and ensure that `release-1.8` always gets TileDB-R 0.24 (now that 0.25 is existing).
+* We need to
+  * Have `main` depend on 2.21, 0.27, and 0.25
+  * Create a `release-1.9` branch
+  * Ensure that `release-1.8` continues to get TileDB-R 0.24 (now that 0.25 is existing)
 
 What needs to be done:
 

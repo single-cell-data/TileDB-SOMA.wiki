@@ -41,6 +41,7 @@ What needs to be done:
   * Edit `apis/r/DESCRIPTION` to bump the TileDB-R dependency to 0.25 (or whatever version)
 * For a PR on the latest release branch (`release-1.8`) in this example:
   * Put up a PR like https://github.com/single-cell-data/TileDB-SOMA/pull/2157 -- only for the CI files
+* After all of this is stable in `main`, you can make a `release-1.9` branch (or whatever version) following the procedure below in this document
 
 What to wait for:
 

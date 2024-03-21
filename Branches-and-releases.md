@@ -62,6 +62,13 @@ What to wait for:
   * https://r2u.stat.illinois.edu/ubuntu/pool/dists/jammy/main/
   * https://tiledb-inc.r-universe.dev/tiledb
 
+If we don't wait for all of those to be true -- if there's some urgency in getting the release out before all R binaries are available -- we need to do things like this:
+
+* https://github.com/single-cell-data/TileDB-SOMA/blob/6ad68dc9a1e4496ed2b69caa0a694c59a0e8f168/.github/workflows/r-ci.yml#L64-L80
+* https://github.com/single-cell-data/TileDB-SOMA/blob/6ad68dc9a1e4496ed2b69caa0a694c59a0e8f168/.github/workflows/r-python-interop-testing.yml#L44-L50
+
+and then this change will need to be undone in a separate PR a day or two later once all the above binary artifacts are available.
+
 ## Deciding on a release
 
 - Post in the common Slack channel that you want to do a release

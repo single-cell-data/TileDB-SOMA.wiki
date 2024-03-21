@@ -24,7 +24,39 @@ can be put up (on `main`) depending on 2.19, 0.25, and 0.23
 - Most of this checklist, except the Conda and TileDB-Cloud steps, can be done by someone at either company
 - Someone at TileDB needs to be involved to complete the Conda and TileDB-Cloud steps
 
-## Deciding
+## Incrementing core versions
+
+Example scenario:
+
+* Currently TileDB-SOMA depends on core 2.20, TileDB-Py 0.26, and TileDB-R 0.24.
+* The latest release branch is `release-1.8`.
+* Now a 2.21 has been released.
+* We need to have `main` depend on 2.21, 0.27, and 0.25; create a `release-1.9` branch; and ensure that `release-1.8` always gets TileDB-R 0.24 (now that 0.25 is existing).
+
+What needs to be done:
+
+* For a PR on the `main` branch
+  * Run `scripts/update_tiledb_version.py 2.21.0` (or whatever version)
+  * Edit `apis/python/setup.py` to bump the TileDB-Py dependency to 0.27 (or whatever version)
+  * Edit `apis/r/DESCRIPTION` to bump the TileDB-R dependency to 0.25 (or whatever version)
+* For a PR on the latest release branch (`release-1.8`) in this example:
+  * Put up a PR like https://github.com/single-cell-data/TileDB-SOMA/pull/2157 -- only for the CI files
+
+What to wait for:
+
+* Core:
+  * Core release GitHub-tagged at https://github.com/TileDB-Inc/TileDB/releases
+  * Platform-specific core artifacts (not just the first two) available at https://github.com/TileDB-Inc/TileDB/releases/tag/2.21.0
+* TileDB-Py:
+  * TileDB-Py release GitHub-tagged at https://github.com/TileDB-Inc/TileDB-Py/releases
+  * PyPI artifacts available at https://pypi.org/project/tiledb/#history
+* TileDB-R:
+  * TileDB-Py release GitHub-tagged at https://github.com/TileDB-Inc/TileDB-R/releases
+  * https://cran.r-project.org/src/contrib/Archive/tiledb/
+  * https://r2u.stat.illinois.edu/ubuntu/pool/dists/jammy/main/
+  * https://tiledb-inc.r-universe.dev/tiledb
+
+## Deciding on a release
 
 - Post in the common Slack channel that you want to do a release
     - Include a list of the PRs that will be in the release — the GitHub UI lets you auto-generate this list

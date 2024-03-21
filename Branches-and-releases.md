@@ -58,7 +58,8 @@ What to wait for:
   * PyPI artifacts available at https://pypi.org/project/tiledb/#history
 * TileDB-R:
   * TileDB-Py release GitHub-tagged at https://github.com/TileDB-Inc/TileDB-R/releases
-  * https://cran.r-project.org/src/contrib/Archive/tiledb/
+  * https://cran.r-project.org/web/packages/tiledb/index.html
+  * https://cloud.r-project.org/web/packages/tiledb/index.html
   * https://r2u.stat.illinois.edu/ubuntu/pool/dists/jammy/main/
   * https://tiledb-inc.r-universe.dev/tiledb
 

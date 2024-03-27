@@ -11,4 +11,5 @@
 * [Information for developers](Information-for-developers)
 * [Branches and releases](Branches-and-releases)
 * [PyPI packaging notes](PyPI-packaging-notes)
+* [Debugging wheel-build issues](Debugging-wheel‐build-issues)
 * [Doc work and sandbox previews](Doc-work-and-sandbox-previews)

@@ -59,6 +59,10 @@ python setup.py bdist_wheel
 ls -l dist/tiledbsoma-*.whl
 
 pip install dist/tiledbsoma-*.whl
+
+cd /tmp/TileDB-SOMA/apis/python
+
+python -m pytest tests/
 ```
 
 ## Running wheel-build CI at will

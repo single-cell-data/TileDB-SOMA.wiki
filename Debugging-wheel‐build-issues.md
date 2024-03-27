@@ -50,7 +50,7 @@ cd tiledbsoma-${tag}
 
 apt-get update
 
-apt install cmake zip
+apt install -y cmake zip
 
 pip install requirements_dev.txt
 

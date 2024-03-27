@@ -52,6 +52,8 @@ apt-get update
 
 apt install -y cmake zip
 
+pip install pybind11
+
 python setup.py bdist_wheel
 ```
 

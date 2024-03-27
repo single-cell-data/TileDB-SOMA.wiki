@@ -5,6 +5,13 @@
 * The `pypy/cibuildwheel` YAML is opaque and does not say everything it's doing
 * This means that if you want to go into a failed wheel-build CI run, click through to the logs, and copy/paste commands to try to repro a CI wheel-build failure, you simply cannot
 
+## Running wheel-build CI at will
+
+* Our "sdist & wheels" CI only auto-runs on releases and on nightly crons. (Please also see our [established procedure](https://github.com/single-cell-data/TileDB-SOMA/wiki/Branches-and-releases).)
+* In this repo to go Actions
+* Then on the left pick the "sdist & wheels" action after "show more workflows"
+* At the right "Run workflow", then your branch
+
 ## Solution
 
 The below is a known-good method to reproduce wheel-build issues outside of CI. They are a truthful record of commands that have been invoked.
@@ -64,10 +71,3 @@ cd /tmp/TileDB-SOMA/apis/python
 
 python -m pytest tests/
 ```
-
-## Running wheel-build CI at will
-
-* Our "sdist & wheels" CI only auto-runs on releases and on nightly crons. (Please also see our [established procedure](https://github.com/single-cell-data/TileDB-SOMA/wiki/Branches-and-releases).)
-* In this repo to go Actions
-* Then on the left pick the "sdist & wheels" action after "show more workflows"
-* At the right "Run workflow", then your branch

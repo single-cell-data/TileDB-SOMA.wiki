@@ -52,8 +52,6 @@ apt-get update
 
 apt install -y cmake zip
 
-pip install requirements_dev.txt
-
 python setup.py bdist_wheel
 ```
 

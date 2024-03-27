@@ -55,6 +55,10 @@ apt install -y cmake zip
 pip install pybind11
 
 python setup.py bdist_wheel
+
+ls -l dist/tiledbsoma-*.whl
+
+pip install dist/tiledbsoma-*.whl
 ```
 
 ## Running wheel-build CI at will

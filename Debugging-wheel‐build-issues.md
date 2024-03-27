@@ -16,9 +16,7 @@
 
 The below is a known-good method to reproduce wheel-build issues outside of CI. They are a truthful record of commands that have been invoked.
 
-* Use Linux. It has been found that if you are on a MacOS machine -- version 14 being current -- and do `python setup.py bdist_wheel` you'll get a wheel build for MacOS 11, which you will of course be promptly unable to install.
-
-* Use a clean `docker run` environment
+* Suggestion: use a clean `docker run` environment for greatest fidelity. If you use an existing system then you make pick up localisms that don't reflect a clean CI-like environment.
 
 ```
 $ alias dreb
@@ -75,3 +73,50 @@ cd /tmp/TileDB-SOMA/apis/python
 
 python -m pytest tests/
 ```
+
+## MacOS
+
+All of the above, except between building the `.whl` file and installing the `.whl` file:
+
+```
+$ ls -l dist/*.whl
+-rw-r--r--  1 johnkerl  staff  415420 Mar 27 11:15 dist/tiledbsoma-1.9.0-cp39-cp39-macosx_10_9_x86_64.whl
+```
+
+If
+```
+$ pip install dist/tiledbsoma-1.9.0-cp39-cp39-macosx_10_9_x86_64.whl
+```
+then
+```
+ERROR: tiledbsoma-1.9.0-cp39-cp39-macosx_11_0_x86_64.whl is not a supported wheel on this platform.
+
+```
+
+Note that my Mac is current at v14:
+
+```
+$ sw_vers
+ProductName:        macOS
+ProductVersion:     14.4.1
+BuildVersion:       23E224
+```
+
+But renaming `11_0` to `14_4` is, surprisingly, not the right thing to do. It turns out that the installer is using `get_platform()` as follows:
+
+```
+>>> from distutils import util
+>>> util.get_platform()
+'macosx-10.9-x86_64'
+```
+
+which is bizarre. Nonetheless the right thing is
+
+```
+mv tiledbsoma-1.9.0-cp39-cp39-macosx_11_0_x86_64.whl tiledbsoma-1.9.0-cp39-cp39-macosx_10_9_x86_64.whl
+```
+at which point
+```
+pip install tiledbsoma-1.9.0-cp39-cp39-macosx_10_9_x86_64.whl
+```
+succeeds.

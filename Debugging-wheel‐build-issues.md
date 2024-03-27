@@ -67,6 +67,10 @@ ls -l dist/tiledbsoma-*.whl
 
 pip install dist/tiledbsoma-*.whl
 
+cd /tmp/TileDB-SOMA/test
+
+tar zxf soco.tgz
+
 cd /tmp/TileDB-SOMA/apis/python
 
 python -m pytest tests/

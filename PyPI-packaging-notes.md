@@ -16,3 +16,5 @@ docker run -e VERSION=0.5.0a2 --rm -it ubuntu:20.04 bash -ec '
   pip3 install tiledbsoma==${VERSION}
   python3 -c "import tiledbsoma; print(tiledbsoma.libtiledbsoma.__file__)"'
 ```
+
+See also https://github.com/single-cell-data/TileDB-SOMA/wiki/Debugging-wheel%E2%80%90build-issues

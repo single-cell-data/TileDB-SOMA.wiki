@@ -100,11 +100,11 @@ and then this change will need to be undone in a separate PR a day or two later 
     - If we need to backport bugfixes from `main` later, we’ll be glad we had this
     - Also we’ll need this just below
     - The moment you make a new release branch like `release-1.8`, also make a new label like `backport release-1.8` -- this will allow the backport bot (discussed above) to work
+- [ ] **R MAIN-BRANCH VERSION**: After a new `release-i.j` branch has been created, put up a PR on `main` setting `apis/r/DESCRIPTION` version to `i.j.99`: for example https://github.com/single-cell-data/TileDB-SOMA/pull/2005. Subsequent commits on `main` will be `i.j.99.1`, `i.j.99.2`, etc.
 - [ ] **CZI ACCEPTANCE TESTS**: As soon as there's a stable commit hash of `main` with all dependent packages updated -- but without waiting for the TileDB-SOMA tag -- loop in CZI for acceptance tests. They may find bugs needing fixing before we do the TileDB-SOMA tag.
     - [ ] Python census-reader acceptance
     - [ ] R census-reader acceptance
     - [ ] Python-only census-builder acceptance
-- [ ] **R MAIN-BRANCH VERSION**: After a new `release-i.j` branch has been created, put up a PR on `main` setting `apis/r/DESCRIPTION` version to `i.j.99`: for example https://github.com/single-cell-data/TileDB-SOMA/pull/2005. Subsequent commits on `main` will be `i.j.99.1`, `i.j.99.2`, etc.
 - [ ] **FEEDSTOCK PRE-CHECK PR**: Before publishing a particular Git tag somewhere on the branch, put up a PR on the feedstock repo with the SHA of the commit you would be tagging
     - Do this no matter how trivial the tag is, even if it's a small patch/micro release touching only one file
     - Check all dependencies are ready:

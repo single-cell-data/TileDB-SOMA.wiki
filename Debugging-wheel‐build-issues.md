@@ -71,6 +71,8 @@ tar zxf soco.tgz
 
 cd /tmp/TileDB-SOMA/apis/python
 
+pip install -r requirements_dev.txt
+
 python -m pytest tests/
 ```
 

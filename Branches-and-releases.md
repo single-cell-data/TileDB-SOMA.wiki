@@ -129,6 +129,10 @@ and then this change will need to be undone in a separate PR a day or two later 
     - Pro-tip: this `tiledbsoma-feedstock` CI takes about half an hour to run
     - If you need to iterate, do additional commits on the branch
 - [ ] **R RELEASE-BRANCH VERSION**: Immediately before publishing a particular Git tag somewhere on the branch, put up a PR on this repo bumping the package version in `apis/r/DESCRTIPTION` and `apis/r/NEWS.md`, as the R package gets its version _not_ from the GitHub tag
+- [ ] **PYPI STORAGE-SPACE CHECK**:
+    - Visit https://pypi.org/project/tiledbsoma/, then Manage Project, then Settings https://pypi.org/manage/project/tiledbsoma/settings/
+    - Make sure we aren't almost out of our 10GB quota -- if we are, delete oldest releases and/or RCs
+    - Failure to do this cab result in a huge mess and the need to make a new tag, as happened here https://github.com/single-cell-data/TileDB-SOMA/issues/2556#issuecomment-2110422212
 - [ ] **GITHUB RC TAG**: Same as next step, but, for `i.j.0` releases, always do a `i.j.0rc0` first (note: no `-` before `rc0`, for PEP386)
     - Too much can change in the dependency chain
     - It's possible for PyPI wheel-builds to fail immediately post-tag, requiring you to have to immediately turn around and do an `i.j.1`. Use the rc to avoid this.

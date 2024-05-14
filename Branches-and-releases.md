@@ -115,6 +115,9 @@ and then this change will need to be undone in a separate PR a day or two later 
             - Core https://github.com/conda-forge/tiledb-feedstock
             - TileDB-Py https://github.com/conda-forge/tiledb-py-feedstock
             - TileDB-R https://github.com/conda-forge/r-tiledb-feedstock
+        - Beware, a given repo's feedstock PR having green CI is _not_ sufficient
+            - Check the repo's Commits tab and check for post-merge CI status there -- which may be failing even if the PR merged cleanly
+            - Expect 1-2 hour lag from PR merge to Anaconda artifacts appearing -- but if they don't, this may be why
     - Conda artifacts
         - https://anaconda.org/conda-forge/tiledb/labels
         - https://anaconda.org/conda-forge/tiledb-py/labels

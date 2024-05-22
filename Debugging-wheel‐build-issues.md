@@ -122,3 +122,5 @@ at which point
 pip install tiledbsoma-1.9.0-cp39-cp39-macosx_10_9_x86_64.whl
 ```
 succeeds.
+
+Note however #2620 wherein it appears that this works for Python 3.9 but not Python 3.11.

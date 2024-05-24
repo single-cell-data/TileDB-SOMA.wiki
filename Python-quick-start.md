@@ -10,6 +10,15 @@ python -m pip install tiledbsoma
 mamba install -c conda-forge -c tiledb tiledbsoma-py
 ```
 
+In case of `illegal instruction` errors when running on older architectures --- e.g. Opteron, non-AVX2 --- the issue is that the pre-compiled binaries available at Conda or PyPI aren't targeted for all processor variants over time. You can use
+
+```
+git clone https://github.com/single-cell-data/TileDB-SOMA.git
+pip install -v -e TileDB-SOMA/apis/python
+```
+
+to effect a local compile. You'll need `cmake` on your system.
+
 ## Python package documentation
 
 [https://tiledbsoma.readthedocs.io/en/latest/python-api.html](https://tiledbsoma.readthedocs.io/en/latest/python-api.html)

@@ -59,6 +59,7 @@ What to wait for:
 * TileDB-R:
   * https://github.com/TileDB-Inc/TileDB-R/releases
   * https://tiledb-inc.r-universe.dev/tiledb
+    * After TileDB-R new version is tagged, put up a PR like https://github.com/TileDB-Inc/tiledb-inc.r-universe.dev/pull/10
   * https://cran.r-project.org/web/packages/tiledb/index.html
   * https://cloud.r-project.org/web/packages/tiledb/index.html (CDN)
   * https://r2u.stat.illinois.edu/ubuntu/pool/dists/jammy/main/ (depends on http://p3m.dev/ update)

@@ -58,9 +58,6 @@ What to wait for:
   * PyPI artifacts available at https://pypi.org/project/tiledb/#history
 * TileDB-R:
   * https://github.com/TileDB-Inc/TileDB-R/releases
-  * https://tiledb-inc.r-universe.dev/tiledb
-    * After TileDB-R new version is tagged, put up a PR like https://github.com/TileDB-Inc/tiledb-inc.r-universe.dev/pull/10
-    * After about an hour or so expect the new version here: https://tiledb-inc.r-universe.dev/builds#package:tiledb
   * https://cran.r-project.org/web/packages/tiledb/index.html
   * https://cloud.r-project.org/web/packages/tiledb/index.html (CDN)
   * https://r2u.stat.illinois.edu/ubuntu/pool/dists/jammy/main/ (depends on http://p3m.dev/ update)
@@ -150,6 +147,9 @@ and then this change will need to be undone in a separate PR a day or two later 
         - Bug fixes
         - Upcoming deprecation notices
     - See https://github.com/single-cell-data/TileDB-SOMA/wiki/PyPI-packaging-notes for how to manually upload to PyPI if needed
+- [ ] Update https://tiledb-inc.r-universe.dev/tiledb
+    - Put up a PR like https://github.com/TileDB-Inc/tiledb-inc.r-universe.dev/pull/10
+    - After about an hour or so expect the new version here: https://tiledb-inc.r-universe.dev/builds#package:tiledb
 - [ ] **CELLXGENE-CENSUS UPDATE**: Put up a PR on [`cellxgene_census`](https://github.com/chanzuckerberg/cellxgene-census/blob/main/api/python/cellxgene_census/pyproject.toml) to have it depend on the new TileDB-SOMA version
     - Without this, any Python user/system that installs both `tiledbsoma` and `cellxgene_census` will get the _older_ version not the _newer_
 - [ ] **FEEDSTOCK POST-TAG PR**: Conda and R (i.e. CRAN) will require manual updating/triggering of updating pipeline.
@@ -243,4 +243,3 @@ Problem to solve:
 * Solution examples:
   * #1972 pins TileDB-R to 0.21 for the `release-1.5` branch
   * #1996 pins TileDB-R to 0.22 for the `release-1.6` branch
-

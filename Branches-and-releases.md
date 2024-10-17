@@ -105,7 +105,7 @@ and then this change will need to be undone in a separate PR a day or two later 
     - [ ] R census-reader acceptance
     - [ ] Python-only census-builder acceptance
 - [ ] **SOMACORE FEEDSTOCK CHECK**: It's possible that in our `apis/python/setup.py` and `.pre-commit-config.yaml` we've bumped a `somacore` version but not the associated Conda feedstock
-    - [ ] Put up a feedstock PR at https://github.com/TileDB-Inc/somacore-feedstock
+    - [ ] Put up a feedstock PR at https://github.com/TileDB-Inc/somacore-feedstock -- please see https://github.com/single-cell-data/SOMA/wiki/Release-procedure and https://github.com/TileDB-Inc/somacore-feedstock/wiki/Release-procedure
     - [ ] Incorporate this in a feedstock PR at https://github.com/TileDB-Inc/tiledbsoma-feedstock
 - [ ] **FEEDSTOCK PRE-CHECK PR**: Before publishing a particular Git tag somewhere on the branch, put up a PR on the feedstock repo with the SHA of the commit you would be tagging
     - Do this no matter how trivial the tag is, even if it's a small patch/micro release touching only one file

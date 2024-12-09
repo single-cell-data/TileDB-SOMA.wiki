@@ -100,6 +100,7 @@ and then this change will need to be undone in a separate PR a day or two later 
     - Also we’ll need this just below
     - The moment you make a new release branch like `release-1.8`, also make a new label like `backport release-1.8` -- this will allow the backport bot (discussed above) to work
 - [ ] **R MAIN-BRANCH VERSION**: After a new `release-i.j` branch has been created, put up a PR on `main` setting `apis/r/DESCRIPTION` version to `i.j.99`: for example https://github.com/single-cell-data/TileDB-SOMA/pull/2005. Subsequent commits on `main` will be `i.j.99.1`, `i.j.99.2`, etc.
+- [ ] Visually/manually audit https://tiledbsoma.readthedocs.io/en/latest/ (note the `latest` bit -- this is `main`) to be sure any new classes/methods/etc are present. There is a a crucial technical compromise as detailed on https://github.com/single-cell-data/TileDB-SOMA/pull/3284. It is not sufficient to only commit Python code and let readthedocs auto-generate -- manual curation is necessary. Check this before the release.
 - [ ] **CZI ACCEPTANCE TESTS**: As soon as there's a stable commit hash of `main` with all dependent packages updated -- but without waiting for the TileDB-SOMA tag -- loop in CZI for acceptance tests. They may find bugs needing fixing before we do the TileDB-SOMA tag.
     - [ ] Python census-reader acceptance
     - [ ] R census-reader acceptance

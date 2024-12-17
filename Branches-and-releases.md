@@ -115,6 +115,7 @@ and then this change will need to be undone in a separate PR a day or two later 
             - Core https://github.com/conda-forge/tiledb-feedstock
             - TileDB-Py https://github.com/conda-forge/tiledb-py-feedstock
             - TileDB-R https://github.com/conda-forge/r-tiledb-feedstock
+        - See also https://github.com/TileDB-Inc/tiledbsoma-feedstock/issues/229 re `pycloud39`
         - Beware, a given repo's feedstock PR having green CI is _not_ sufficient
             - Check the repo's Commits tab and check for post-merge CI status there -- which may be failing even if the PR merged cleanly
             - Expect 1-2 hour lag from PR merge to Anaconda artifacts appearing -- but if they don't, this may be why
@@ -160,6 +161,7 @@ and then this change will need to be undone in a separate PR a day or two later 
     - Beware `rc` vs `main` release channel as here: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/46/files.
         - Use `rc` channel for RC releases, `main` for all others.
         - If you forget, this is fixable as here: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/58
+    - See also https://github.com/TileDB-Inc/tiledbsoma-feedstock/issues/229 re `pycloud39`
     - Pro-tip, this `tiledbsoma-feedstock` CI takes about half an hour to run
     - But update `sha` and `url` this time, with `git_url` and `git_rev` commented back out
     - The `sha256` is computed from `TileDB-SOMA-i.j.k.tar.gz` which can be found at `https://github.com/single-cell-data/TileDB-SOMA/releases/tag/i.j.k`

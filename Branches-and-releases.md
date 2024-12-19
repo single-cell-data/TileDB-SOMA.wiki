@@ -155,9 +155,10 @@ and then this change will need to be undone in a separate PR a day or two later 
     - After about an hour or so expect the new version here: https://tiledb-inc.r-universe.dev/builds#package:tiledb
 - [ ] **CELLXGENE-CENSUS UPDATE**: Put up a PR on [`cellxgene_census`](https://github.com/chanzuckerberg/cellxgene-census/blob/main/api/python/cellxgene_census/pyproject.toml) to have it depend on the new TileDB-SOMA version
     - Without this, any Python user/system that installs both `tiledbsoma` and `cellxgene_census` will get the _older_ version not the _newer_
-- [ ] **FEEDSTOCK POST-TAG PR**: Conda and R (i.e. CRAN) will require manual updating/triggering of updating pipeline.
+- [ ] **FEEDSTOCK POST-TAG PRs**: Conda and R (i.e. CRAN) will require manual updating/triggering of updating pipeline.
     - Another feedstock PR but with the final SHA. And this one to actually merge, not just put up as a CI canary like the previous one was
     - Same `recipe/meta.yaml`
+    - Also another PR on this branch: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/242
     - Beware `rc` vs `main` release channel as here: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/46/files.
         - Use `rc` channel for RC releases, `main` for all others.
         - If you forget, this is fixable as here: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/58

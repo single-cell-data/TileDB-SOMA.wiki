@@ -107,6 +107,7 @@ and then this change will need to be undone in a separate PR a day or two later 
     - [ ] Python-only census-builder acceptance
 - [ ] **SOMACORE FEEDSTOCK CHECK**: It's possible that in our `apis/python/setup.py` and `.pre-commit-config.yaml` we've bumped a `somacore` version but not the associated Conda feedstock
     - [ ] Put up a feedstock PR at https://github.com/TileDB-Inc/somacore-feedstock -- please see https://github.com/single-cell-data/SOMA/wiki/Release-procedure and https://github.com/TileDB-Inc/somacore-feedstock/wiki/Release-procedure
+    - [ ] Also check the `pycloud39` branch (e.g. https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/248)
     - [ ] Incorporate this in a feedstock PR at https://github.com/TileDB-Inc/tiledbsoma-feedstock
 - [ ] **FEEDSTOCK PRE-CHECK PR**: Before publishing a particular Git tag somewhere on the branch, put up a PR on the feedstock repo with the SHA of the commit you would be tagging
     - Do this no matter how trivial the tag is, even if it's a small patch/micro release touching only one file
@@ -158,7 +159,7 @@ and then this change will need to be undone in a separate PR a day or two later 
 - [ ] **FEEDSTOCK POST-TAG PRs**: Conda and R (i.e. CRAN) will require manual updating/triggering of updating pipeline.
     - Another feedstock PR but with the final SHA. And this one to actually merge, not just put up as a CI canary like the previous one was
     - Same `recipe/meta.yaml`
-    - Also another PR on this branch: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/242
+    - Also the `pycloud39` branch (e.g. https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/249)
     - Beware `rc` vs `main` release channel as here: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/46/files.
         - Use `rc` channel for RC releases, `main` for all others.
         - If you forget, this is fixable as here: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/58

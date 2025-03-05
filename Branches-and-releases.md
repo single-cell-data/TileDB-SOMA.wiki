@@ -112,6 +112,7 @@ and then this change will need to be undone in a separate PR a day or two later 
     - [ ] Put up a feedstock PR at https://github.com/TileDB-Inc/somacore-feedstock -- please see https://github.com/single-cell-data/SOMA/wiki/Release-procedure and https://github.com/TileDB-Inc/somacore-feedstock/wiki/Release-procedure
     - [ ] Also check the `pycloud39` branch (e.g. https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/248)
     - [ ] Incorporate this in a feedstock PR at https://github.com/TileDB-Inc/tiledbsoma-feedstock
+    - [ ] Also https://github.com/conda-forge/somacore-feedstock -- [we need both feedstocks updated now](https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/283#issuecomment-2702321118)
 - [ ] **FEEDSTOCK PRE-CHECK PR**: Before publishing a particular Git tag somewhere on the branch, put up a PR on the feedstock repo with the SHA of the commit you would be tagging
     - Do this no matter how trivial the tag is, even if it's a small patch/micro release touching only one file
     - Check all dependencies are ready:

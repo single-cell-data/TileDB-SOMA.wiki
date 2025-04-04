@@ -157,7 +157,7 @@ Before publishing a particular Git tag somewhere on the branch, put up a PR on t
 - Pro-tip: this `tiledbsoma-feedstock` CI takes about half an hour to run
 - If you need to iterate, do additional commits on the branch
 
-# R release-branch version
+## R release-branch version
 
 Immediately before publishing a particular Git tag somewhere on the branch, put up a PR on this repo bumping the package version in `apis/r/DESCRTIPTION` and `apis/r/NEWS.md`, as the R package gets its version _not_ from the GitHub tag
 

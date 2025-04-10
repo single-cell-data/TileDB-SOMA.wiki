@@ -131,31 +131,9 @@ It's possible that in our `apis/python/setup.py` and `.pre-commit-config.yaml` w
 
 ## tiledbsoma Conda-feedstock pre-check PR
 
-Before publishing a particular Git tag somewhere on the branch, put up a PR on the feedstock repo with the SHA of the commit you would be tagging
+Before publishing a particular Git tag somewhere on the branch, put up a pair of PRs on the feedstock repo with the SHA of the commit you would be tagging.
 
-- Do this no matter how trivial the tag is, even if it's a small patch/micro release touching only one file
-- Check all dependencies are ready:
-    - Conda feedstocks
-        - Core https://github.com/conda-forge/tiledb-feedstock
-        - TileDB-Py https://github.com/conda-forge/tiledb-py-feedstock
-        - TileDB-R https://github.com/conda-forge/r-tiledb-feedstock
-    - See also https://github.com/TileDB-Inc/tiledbsoma-feedstock/issues/229 re `pycloud39`
-    - Beware, a given repo's feedstock PR having green CI is _not_ sufficient
-        - Check the repo's Commits tab and check for post-merge CI status there -- which may be failing even if the PR merged cleanly
-        - Expect 1-2 hour lag from PR merge to Anaconda artifacts appearing -- but if they don't, this may be why
-- Conda artifacts
-    - https://anaconda.org/conda-forge/tiledb/labels
-    - https://anaconda.org/conda-forge/tiledb-py/labels
-    - https://anaconda.org/conda-forge/r-tiledb/labels
-- Edit `recipe/meta.yaml` to point at a `git_url` and `git_rev` than `sha` and `url`
-- Beware `rc` vs `main` release channel as here: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/46/files.
-    - Use `rc` channel for RC releases, `main` for all others.
-    - If you forget, this is fixable as here: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/58
-- When it comes time to update `recipe/meta.yaml` for a new release, explicitly compare the value of the `Version` field in `apis/r/DESCRIPTION` with the jinja2 variable `version_r` in the recipe
-- Example PR: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/18
-- Wait for CI on this repo to be green
-- Pro-tip: this `tiledbsoma-feedstock` CI takes about half an hour to run
-- If you need to iterate, do additional commits on the branch
+Please follow the instructions about [Conda and feedstock PRs](https://github.com/single-cell-data/TileDB-SOMA/wiki/About-Conda-and-feedstockPRs).
 
 ## R release-branch version
 

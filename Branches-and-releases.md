@@ -133,7 +133,7 @@ It's possible that in our `apis/python/setup.py` and `.pre-commit-config.yaml` w
 
 Before publishing a particular Git tag somewhere on the branch, put up a pair of PRs on the feedstock repo with the SHA of the commit you would be tagging.
 
-Please follow the instructions about [Conda and feedstock PRs](https://github.com/single-cell-data/TileDB-SOMA/wiki/About-Conda-and-feedstockPRs).
+Please follow the instructions about [Conda and feedstock PRs](https://github.com/single-cell-data/TileDB-SOMA/wiki/About-Conda-and-feedstock-PRs).
 
 ## R release-branch version
 
@@ -184,7 +184,7 @@ Put up a PR on [`cellxgene_census`](https://github.com/chanzuckerberg/cellxgene-
 
 ## tiledbsoma Conda-feedstock PR
 
-Please follow the instructions about [Conda and feedstock PRs](https://github.com/single-cell-data/TileDB-SOMA/wiki/About-Conda-and-feedstockPRs).
+Please follow the instructions about [Conda and feedstock PRs](https://github.com/single-cell-data/TileDB-SOMA/wiki/About-Conda-and-feedstock-PRs).
 
 ## TileDB-internal Docker-image repos
 

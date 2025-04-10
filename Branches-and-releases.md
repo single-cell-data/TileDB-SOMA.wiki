@@ -184,50 +184,7 @@ Put up a PR on [`cellxgene_census`](https://github.com/chanzuckerberg/cellxgene-
 
 ## tiledbsoma Conda-feedstock PR
 
-- Put up another feedstock PR, like the pre-check above, but with the final SHA. And this one to actually merge, not just put up as a CI canary like the previous one was
-- Same `recipe/meta.yaml`
-- Also the `pycloud39` branch (e.g. https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/249)
-- Beware `rc` vs `main` release channel as here: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/46/files.
-    - Use `rc` channel for RC releases, `main` for all others.
-    - If you forget, this is fixable as here: https://github.com/TileDB-Inc/tiledbsoma-feedstock/pull/58
-- See also https://github.com/TileDB-Inc/tiledbsoma-feedstock/issues/229 re `pycloud39`
-- Pro-tip, this `tiledbsoma-feedstock` CI takes about half an hour to run
-- But update `sha` and `url` this time, with `git_url` and `git_rev` commented back out
-- The `sha256` is computed from `TileDB-SOMA-i.j.k.tar.gz` which can be found at `https://github.com/single-cell-data/TileDB-SOMA/releases/tag/i.j.k`
-- Re-render locally. This will do a `git commit` on your behalf in your local repo: `git push` this.
-```
-conda install -n root -c conda-forge conda-smithy
-# or perhaps
-mamba install conda-smithy
-cd tiledbsoma-feedstock
-conda smithy rerender --commit auto
-
-# or keeping your base env clean
-mamba create --yes -n rerender conda-smithy
-conda activate conda-smithy
-cd tiledbsoma-feedstock
-conda smithy rerender --commit auto
-```
-
-If
-```
-RuntimeError: conda-smithy version (3.24.1) is out-of-date (3.26.3) in conda-smithy's environment. Exiting.
-```
-then
-```
-mamba upgrade -c conda-forge conda-smithy -n base
-```
-and retry the above.
-
-Here are some Anaconda links:
-
-- https://anaconda.org/tiledb/libtiledbsoma
-- https://anaconda.org/tiledb/tiledbsoma-py
-
-Pro-tip: Empirically we find that it takes well over an hour for artifacts to start to appear. This impacts when PRs on the two TileDB-internal docker-image repops can possibly be expected to start passing.
-
-- Where you can see more: https://dev.azure.com/TileDB-Inc/CI/_build?definitionId=43
-- Go to https://dev.azure.com/TileDB-Inc/CI/_build and look for `Merge pull request ...`
+Please follow the instructions about [Conda and feedstock PRs](https://github.com/single-cell-data/TileDB-SOMA/wiki/About-Conda-and-feedstockPRs).
 
 ## TileDB-internal Docker-image repos
 

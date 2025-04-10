@@ -107,4 +107,5 @@ Iterative process:
 * `git push`
 * Look at Azure CI status from your PR on [TileDB-Inc/tiledbsoma-feedstock](TileDB-Inc/tiledbsoma-feedstock)
   * If needed to get CI green and the PR reviewed, return to step one: modify source files
-```
+  * You may need to add missing dependencies to `recipe/meta.yml`
+  * In some cases, we may need to update other packages' feedstocks in order to get the versions we need available from Anaconda

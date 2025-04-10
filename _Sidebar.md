@@ -10,6 +10,7 @@
 
 * [Information for developers](Information-for-developers)
 * [Branches and releases](Branches-and-releases)
+* [About Conda and feedstock PRs](About-Conda-and-feedstock-PRs)
 * [PyPI packaging notes](PyPI-packaging-notes)
 * [Debugging wheel-build issues](Debugging-wheel‐build-issues)
 * [Doc work and sandbox previews](Doc-work-and-sandbox-previews)

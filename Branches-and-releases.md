@@ -69,6 +69,22 @@ If we don't wait for all of those to be true -- if there's some urgency in getti
 
 and then this change will need to be undone in a separate PR a day or two later once all the above binary artifacts are available.
 
+# Shortest list
+
+Uf you've done this a few times before:
+
+* Discuss with the team
+* Check all backports are in from `main` to `release-i.j`
+* Conda-feedstock pre-check PRs for `main` and `py39cloud` branches
+* Check for storage space at PyPI
+* Manually run wheel-build and `pkgdown` actions
+* Make the GitHub release tag with edited release notes
+* Real Conda-feedstock post-tag PRs for `main` and `py39cloud` branches
+* TileDB-internal notebook-image and UDF-image PRs
+* Request deployment to cloud
+
+The rest of this document is a spell-out of these essential steps.
+
 # Deciding on a release
 
 - Post in the common Slack channel that you want to do a release

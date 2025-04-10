@@ -10,7 +10,7 @@ Here's what we need to do with Conda for TileDB-SOMA, and when, and why:
   * [PyPI binaries for Python](https://pypi.org/project/tiledbsoma/#history) -- auto-triggered by the GitHub release tag: config [here](https://github.com/single-cell-data/TileDB-SOMA/blob/main/.github/workflows/python-packaging.yml), runs [here](https://github.com/single-cell-data/TileDB-SOMA/actions/workflows/python-packaging.yml)
   * [r-universe binaries](https://tiledb-inc.r-universe.dev/tiledbsoma) for R -- [auto-triggered](https://github.com/r-universe/tiledb-inc) by the GitHub release tag
   * Conda binaries for Python, R, and C++, via three feedstock repos/branches
-    * PRs merged to [TileDB-Inc/tiledbsoma-feedstock](TileDB-Inc/tiledbsoma-feedstock) `main` and `py39cloud` branches result in Anaconda artifacts for [Python](https://anaconda.org/tiledb/tiledbsoma-py/files), [R](https://anaconda.org/tiledb/r-tiledbsoma/labels), and [C++](https://anaconda.org/tiledb/libtiledbsoma/labels)
+    * PRs merged to [TileDB-Inc/tiledbsoma-feedstock](TileDB-Inc/tiledbsoma-feedstock) `main` and `py39cloud` branches result in Anaconda artifacts for [Python](https://anaconda.org/tiledb/tiledbsoma-py/files), [R](https://anaconda.org/tiledb/r-tiledbsoma/files), and [C++](https://anaconda.org/tiledb/libtiledbsoma/files)
     * PRs merged to the open-source repo [conda-forge/tiledbsoma-feedstock](https://github.com/conda-forge/tiledbsoma-feedstock) result in Anaconda artifacts for [Python](https://anaconda.org/conda-forge/tiledbsoma-py)
 
 Complicating factors:
@@ -106,6 +106,24 @@ Iterative process:
   * If it's not configured correctly, return to step one: modify source files
 * `git push`
 * Look at Azure CI status from your PR on [TileDB-Inc/tiledbsoma-feedstock](TileDB-Inc/tiledbsoma-feedstock)
+  * A successful Azure CI run usually takes about 50 minutes
   * If needed to get CI green and the PR reviewed, return to step one: modify source files
   * You may need to add missing dependencies to `recipe/meta.yml`
   * In some cases, we may need to update other packages' feedstocks in order to get the versions we need available from Anaconda
+
+# Artifacts
+
+After you merge your real (not pre-check) feedstock PR, after about an hour for Anaconda CDN propagation,
+you should see artifacts for your newly tagged release here:
+
+* https://anaconda.org/tiledb/tiledbsoma-py/files
+* https://anaconda.org/tiledb/r-tiledbsoma/files
+* https://anaconda.org/tiledb/libtiledbsoma/files
+
+# Other feedstock repos
+
+* Core: https://github.com/conda-forge/tiledb-feedstock
+* TileDB-Py: https://github.com/conda-forge/tiledb-py-feedstock
+* TileDB-R: https://github.com/conda-forge/r-tiledb-feedstock
+
+A given repo's feedstock PR having green CI is _not_ sufficient.  Check the repo's Commits tab and check for post-merge CI status there --- which may be failing even if the PR merged cleanly.

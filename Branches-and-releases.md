@@ -71,7 +71,7 @@ and then this change will need to be undone in a separate PR a day or two later 
 
 # Shortest list
 
-Uf you've done this a few times before:
+If you've done this a few times before:
 
 * Discuss with the team
 * Check all backports are in from `main` to `release-i.j`

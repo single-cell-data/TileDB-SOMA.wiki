@@ -28,7 +28,7 @@ The rest of this document is for the person(s) doing the release.
 
 ## Example scenario
 
-* Currently TileDB-SOMA depends on core 2.20, TileDB-Py 0.26, and TileDB-R 0.24.
+* Currently TileDB-SOMA depends on core 2.20 and TileDB-R 0.24.
 * The latest release branch is `release-1.8`.
 * Now a 2.21 has been released.
 * We need to:
@@ -40,7 +40,6 @@ The rest of this document is for the person(s) doing the release.
 
 * For a PR on the `main` branch:
   * Run `scripts/update_tiledb_version.py 2.21.0` (or whatever version)
-  * Edit `apis/python/setup.py` to bump the TileDB-Py dependency to 0.27 (or whatever version)
   * Edit `apis/r/DESCRIPTION` to bump the TileDB-R dependency to 0.25 (or whatever version)
   * All that should go into a single PR like https://github.com/single-cell-data/TileDB-SOMA/pull/2150
 * For a PR on the latest release branch (`release-1.8`) in this example:
